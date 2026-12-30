@@ -163,8 +163,7 @@ function Hero() {
           <a
             className="btn outlineBtn"
             href={resume}
-            target="_blank"
-            rel="noopener"
+            download="Roshan_Patil_Software_Engineer.pdf"
           >
             <FileText size={16} />
             Résumé
@@ -844,8 +843,8 @@ function Education() {
             <h4>MongoDB Java Developer Path</h4>Learning path completed · 12 of
             12 units
           </div>
-          <a href={resume}>
-            View résumé <ArrowUpRight />
+          <a href={resume} download="Roshan_Patil_Software_Engineer.pdf">
+            Download résumé <ArrowUpRight />
           </a>
         </article>
       </div>
